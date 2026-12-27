@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <title>KosSplit IDR</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex items-center justify-center p-6">
+  <div class="max-w-lg w-full bg-slate-900 border border-slate-800 rounded-2xl p-6 space-y-4 text-center">
+    <img src="./icons/icon-192.png" alt="KosSplit IDR" class="w-16 h-16 mx-auto rounded-2xl" />
+    <h1 class="text-xl font-bold">KosSplit IDR siap di-deploy</h1>
+    <p class="text-sm text-slate-400">
+      Ganti berkas ini dengan <code>index.html</code> lengkap dari editor bila Anda sudah melakukan kustomisasi tambahan, lalu upload ke GitHub Pages.
+    </p>
+  </div>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
